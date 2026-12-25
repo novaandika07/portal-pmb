@@ -2,8 +2,149 @@
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    /* Colors from Stitch (Beranda Dark — Nova Institut Technology) */
+    --color-dark-ground: #010831;
+    --color-dark-surface: #0b1d46;
+    --color-dark-elevated: #223a70;
+    --color-dark-accent: #fdf0c7;
+    --color-on-dark-accent: #010831;
+    --color-dark-accent-hover: #f5e1a4;
+    --color-dark-on-surface: #ffffff;
+    --color-dark-on-surface-muted: #cbd5e1;
+    --color-dark-outline: #223a70;
+    --color-dark-outline-soft: #1a2e5c;
+    --color-light-surface: #ffffff;
+    --color-status-success-bg: #064e3b;
+    --color-status-success-text: #a7f3d0;
+    --color-status-success-border: #10b981;
+    --color-status-warning-bg: #451a03;
+    --color-status-warning-text: #fde68a;
+    --color-status-warning-border: #f59e0b;
+    --color-status-info-bg: #1e3a8a;
+    --color-status-info-text: #bfdbfe;
+    --color-status-info-border: #3b82f6;
+    --color-status-error-bg: #450a0a;
+    --color-status-error-text: #fecaca;
+    --color-status-error-border: #ef4444;
+
+    /* Fonts from Stitch */
+    --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-headline: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-title: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-label: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Red Hat Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Typography scale from Stitch */
+    --text-display-lg: 48px;
+    --text-display-lg--line-height: 56px;
+    --text-display-lg--letter-spacing: -0.75px;
+    --text-display-lg--font-weight: 800;
+
+    --text-display-lg-mobile: 30px;
+    --text-display-lg-mobile--line-height: 38px;
+    --text-display-lg-mobile--letter-spacing: -0.5px;
+    --text-display-lg-mobile--font-weight: 800;
+
+    --text-headline-lg: 36px;
+    --text-headline-lg--line-height: 44px;
+    --text-headline-lg--letter-spacing: -0.5px;
+    --text-headline-lg--font-weight: 700;
+
+    --text-headline-lg-mobile: 24px;
+    --text-headline-lg-mobile--line-height: 32px;
+    --text-headline-lg-mobile--letter-spacing: -0.25px;
+    --text-headline-lg-mobile--font-weight: 700;
+
+    --text-headline-md: 28px;
+    --text-headline-md--line-height: 36px;
+    --text-headline-md--letter-spacing: -0.25px;
+    --text-headline-md--font-weight: 700;
+
+    --text-headline-sm: 22px;
+    --text-headline-sm--line-height: 30px;
+    --text-headline-sm--letter-spacing: 0px;
+    --text-headline-sm--font-weight: 700;
+
+    --text-title-lg: 18px;
+    --text-title-lg--line-height: 26px;
+    --text-title-lg--letter-spacing: 0px;
+    --text-title-lg--font-weight: 700;
+
+    --text-title-md: 16px;
+    --text-title-md--line-height: 24px;
+    --text-title-md--letter-spacing: 0px;
+    --text-title-md--font-weight: 600;
+
+    --text-body-lg: 17px;
+    --text-body-lg--line-height: 28px;
+    --text-body-lg--letter-spacing: 0px;
+    --text-body-lg--font-weight: 400;
+
+    --text-body-md: 15px;
+    --text-body-md--line-height: 24px;
+    --text-body-md--letter-spacing: 0px;
+    --text-body-md--font-weight: 400;
+
+    --text-body-sm: 13px;
+    --text-body-sm--line-height: 20px;
+    --text-body-sm--letter-spacing: 0px;
+    --text-body-sm--font-weight: 400;
+
+    --text-label-lg: 15px;
+    --text-label-lg--line-height: 20px;
+    --text-label-lg--letter-spacing: 0.1px;
+    --text-label-lg--font-weight: 600;
+
+    --text-label-md: 13px;
+    --text-label-md--line-height: 18px;
+    --text-label-md--letter-spacing: 0.25px;
+    --text-label-md--font-weight: 600;
+
+    --text-label-sm: 12px;
+    --text-label-sm--line-height: 16px;
+    --text-label-sm--letter-spacing: 0.5px;
+    --text-label-sm--font-weight: 700;
+
+    --text-mono-sm: 13px;
+    --text-mono-sm--line-height: 18px;
+    --text-mono-sm--letter-spacing: 0px;
+    --text-mono-sm--font-weight: 500;
+
+    /* Border radius from Stitch */
+    --radius-sm: 4px;
+    --radius-control: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+
+    /* Spacing from Stitch */
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section-sm: 48px;
+    --spacing-section: 72px;
+    --spacing-page-margin: 20px;
+
+    /* Transitions from Stitch */
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: ease-out;
+}
+
+@layer base {
+    html,
+    body {
+        overflow-x: clip;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
 }

@@ -23,20 +23,28 @@ Proyek UAS Web, individu (proyek no. 25). Batas pengumpulan: 29 Desember 2026.
 
 ## 3. Fitur Publik
 
-Semua bagian berada di satu halaman (`/`), dengan navigasi anchor dan menu hamburger di layar kecil.
+Halaman publik dibagi menjadi dua halaman dengan navbar dan footer yang sama serta menu hamburger di layar kecil:
+
+### 3.1 Beranda (`/`)
 
 | No | Bagian | Isi | Sumber data |
 |---|---|---|---|
-| 1 | Hero | Judul, tahun akademik, tombol "Saya Berminat" | Statis |
+| 1 | Hero | Judul, tahun akademik, tombol "Daftar Minat" ke `/jalur-seleksi#form-minat` | Statis |
 | 2 | Sambutan | Foto dan sambutan pimpinan | Statis |
-| 3 | Berita | 3 kartu berita | Statis |
-| 4 | Pengumuman | Daftar pengumuman dengan tanggal | Statis |
-| 5 | Visi-Misi | Satu visi dan daftar misi | Statis |
-| 6 | Program Studi | Kartu nama, jenjang, deskripsi | `config/pmb.php` |
+| 3 | Visi-Misi | Satu visi dan daftar misi | Statis |
+| 4 | Program Studi | Kartu nama, jenjang, deskripsi | `config/pmb.php` |
+| 5 | Berita | 1 berita utama dan 2 berita lainnya | Statis |
+| 6 | Pengumuman | Daftar pengumuman dengan tanggal | Statis |
 | 7 | Fasilitas | Kartu foto dan nama fasilitas | Statis |
-| 8 | Jalur Seleksi | Nama, deskripsi, syarat, periode, kuota, status | Tabel `admission_paths` |
-| 9 | Form Minat | Formulir calon mahasiswa | Disimpan ke `inquiries` |
-| 10 | Footer | Alamat, kontak, media sosial, hak cipta | Statis |
+| 8 | Ajakan Daftar Minat | Banner dengan tombol menuju `/jalur-seleksi#form-minat` | Statis |
+| 9 | Footer | Alamat, kontak, daftar program studi, hak cipta | Statis & `config/pmb.php` |
+
+### 3.2 Jalur Seleksi (`/jalur-seleksi`)
+
+| No | Bagian | Isi | Sumber data |
+|---|---|---|---|
+| 1 | Daftar & Detail Jalur Seleksi | Nama, deskripsi, syarat, periode, kuota, status | Tabel `admission_paths` |
+| 2 | Form Minat | Formulir calon mahasiswa (`POST /jalur-seleksi`) | Disimpan ke `inquiries` |
 
 Aturan jalur seleksi:
 
