@@ -1,0 +1,8 @@
+.env
+.env.*
+node_modules
+vendor
+docs
+tests
+public/index.php
+public/hot
